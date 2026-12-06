@@ -145,6 +145,5 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 
 </div>
 
-*Always learning. Always building.*
 
 </div>
