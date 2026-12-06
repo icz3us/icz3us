@@ -132,8 +132,9 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 
 ---
 
+<h2 align="left">Contribution Activity</h2>
+
 <div align="center">
-  <h2>Contribution Activity</h2>
   <img
     src="https://raw.githubusercontent.com/icz3us/icz3us/output/github-contribution-grid-snake-dark.svg"
     alt="Contribution Snake Animation"
@@ -142,23 +143,21 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 </div>
 ---
 
-<h2 align="center">Connect With Me</h2>
+<h2 align="left">Connect With Me</h2>
 
-<div align="center">
+<div align="left">
+  <a href="https://www.linkedin.com/in/icon-zeus-gonzales-4b1729330/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://zeus.bytedev.tech/">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://bytedev.tech/">
+    <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
+  </a>
+</div>
 
-<a href="https://www.linkedin.com/in/icon-zeus-gonzales-4b1729330/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://zeus.bytedev.tech/">
-  <img src="https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://bytedev.tech/">
-  <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
-</a>
-
-<br/>
-
-<i>Always learning. Always building.</i>
+<p align="center"><i>Always learning. Always building.</i></p>
 
 </div>
 
