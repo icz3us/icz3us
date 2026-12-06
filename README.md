@@ -34,16 +34,21 @@ Building practical applications, learning by shipping projects, and exploring th
 
 > Some projects are academic or experimental work. Their repositories contain the current implementation and details.
 
+
 ## GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=icz3us&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=3FB950&include_all_commits=true" alt="GitHub statistics for icz3us" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icz3us&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&langs_count=6" alt="Most used languages for icz3us" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=icz3us&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icz3us&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=icz3us&theme=github-dark-blue&hide_border=true" />
+
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=icz3us&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub contribution streak for icz3us" />
-</div>
 
 ---
 
