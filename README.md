@@ -145,7 +145,8 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 
 <h2 align="left">Connect With Me</h2>
 
-<div align="left">
+<div align="center">
+
   <a href="https://www.linkedin.com/in/icon-zeus-gonzales-4b1729330/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -155,9 +156,10 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
   <a href="https://bytedev.tech/">
     <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
   </a>
-</div>
 
-<p align="center"><i>Always learning. Always building.</i></p>
+  <br/>
+
+  <i>Always learning. Always building.</i>
 
 </div>
 
