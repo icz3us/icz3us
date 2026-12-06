@@ -132,7 +132,14 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 
 ---
 
-
+<div align="center">
+  <h2>Contribution Activity</h2>
+  <img
+    src="https://raw.githubusercontent.com/icz3us/icz3us/output/github-contribution-grid-snake-dark.svg"
+    alt="Contribution Snake Animation"
+    width="100%"
+  />
+</div>
 ---
 
 <h2 align="center">Connect With Me</h2>
