@@ -123,20 +123,27 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
 ---
 
 
-<div align="center">
-## Connect With Me
+---
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/icon-zeus-gonzales-4b1729330/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://zeus.bytedev.tech/" target="_blank">
-    <img src="https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://bytedev.tech/" target="_blank">
-    <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
-  </a>
-</p>
+<h2 align="center">Connect With Me</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/icon-zeus-gonzales-4b1729330/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://zeus.bytedev.tech/">
+  <img src="https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://bytedev.tech/">
+  <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
+</a>
+
+<br/>
+
+<i>Always learning. Always building.</i>
+
+</div>
 
 *Always learning. Always building.*
 
