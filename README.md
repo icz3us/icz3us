@@ -39,9 +39,8 @@ Building practical applications, learning by shipping projects, and exploring th
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=icz3us&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icz3us&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages"/>
 
   <br/>
 
