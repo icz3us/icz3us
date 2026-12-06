@@ -5,6 +5,10 @@
   />
 </div>
 <div align="center">
+  
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Information+Technology+Undergraduate;Full-Stack+Development+Enthusiast;Building+Ideas+Into+Software" />
+</div>
 
 # Icon Zeus Gonzales
 ### `icz3us` · Information Technology Undergraduate
