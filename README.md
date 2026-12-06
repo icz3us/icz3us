@@ -23,7 +23,11 @@ Building practical software solutions through web development, backend systems, 
 
 ## About
 
-I'm an Information Technology undergraduate at Gordon College focused on developing practical web applications, with hands-on experience building frontend interfaces, backend APIs, and database-driven systems using technologies such as Vue, React, Next.js, PHP, and Java.
+I am a graduating Information Technology student at **Gordon College**, with a strong interest in software engineering and full-stack web development. I have hands-on experience designing and developing web applications, building frontend interfaces, implementing backend APIs, and working with database-driven systems using technologies such as Vue.js, React, Next.js, PHP, and Java.
+
+Throughout my academic journey, I have worked on various software projects involving system design, application development, database management, and the integration of emerging technologies. I enjoy turning ideas into practical solutions, exploring new technologies, and continuously improving my development skills. I also value collaboration, problem-solving, and writing maintainable code that addresses real-world needs.
+
+As I prepare to transition from academia into the professional IT industry, I am looking forward to opportunities where I can contribute to development teams, apply my technical knowledge, gain industry experience, and grow as a software developer.
 
 ## Tech Stack
 
