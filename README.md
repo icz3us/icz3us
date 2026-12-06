@@ -138,13 +138,25 @@ As I prepare to transition from academia into the professional IT industry, I am
 
 <h2 align="left">Contribution Activity</h2>
 
+
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/icz3us/icz3us/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake Animation"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/icz3us/icz3us/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/icz3us/icz3us/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/icz3us/icz3us/output/github-snake.svg"
+      width="100%"
+    />
+  </picture>
 </div>
+
 ---
 
 <h2 align="left">Connect With Me</h2>
