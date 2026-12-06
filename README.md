@@ -157,7 +157,16 @@ I'm an Information Technology undergraduate at Gordon College focused on develop
     <img src="https://img.shields.io/badge/Team_ByteDev-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Team ByteDev"/>
   </a>
 
-  <br/>
+  <br/><br/>
+
+  <a href="mailto:iconzeus@gmail.com">
+    <img src="https://img.shields.io/badge/Personal_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email"/>
+  </a>
+  <a href="mailto:bytedevtech@gmail.com">
+    <img src="https://img.shields.io/badge/ByteDev_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="ByteDev Email"/>
+  </a>
+
+  <br/><br/>
 
   <i>Always learning. Always building.</i>
 
